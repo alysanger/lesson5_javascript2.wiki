@@ -13,8 +13,7 @@ Aly Sanger-Hodgson
 Lesson 5 further strengthens our working knowledge of JavaScript and GIT.
 
 ### View Project:
-(Replace this statement with your Github Page URL that was created when you 
- published the project.)
+https://alysanger.github.io/lesson5_javascript2/
 
 ### Lessons Learned in the Assignment:
 1. JavaScript, Functions, Arrays & Loops - Ways to manage & code JavaScript.
